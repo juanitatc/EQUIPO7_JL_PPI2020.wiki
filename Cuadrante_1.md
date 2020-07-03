@@ -1,6 +1,7 @@
 # MUJER Y VIDA
 ## Diagrama de pescado
-![espina de pescado](https://user-images.githubusercontent.com/66490549/85880248-501e4480-b7a1-11ea-93e7-9cd24b2c2e16.png)
+![image](https://user-images.githubusercontent.com/66490549/86491035-1ca66180-bd2f-11ea-90e1-2f9b148a04dc.png)
+
 
 ## Declaración de la situación
 
