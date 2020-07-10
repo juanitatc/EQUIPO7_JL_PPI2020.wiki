@@ -19,8 +19,7 @@ Otro factor que se conoce es la falta de responsabilidad ya que existen diferent
 
 ## Descripción de la visión del producto 
 
-Es un servicio que brindamos para las mujeres que comienzan su vida sexual activa y  al mismo tiempo es una aplicación que nos ayuda para que se cuiden de un embarazo no deseado pero especialmente en prevenir un aborto.
-la aplicación lleva por nombre “mujer y vida” ya que el ser humano se convierte en vida desde el vientre de la madre, esta app te ayudará a tener más conocimiento, sobre todo en el ámbito de los abortos; también tendrá la posibilidad del acceso de la pareja (solo si ellos lo desean).
+Brindar una aplicación para las mujeres que comienzan su vida sexual activa y al mismo tiempo ayudarles para que se cuiden de un embarazo no deseado pero especialmente en prevenir un aborto. la aplicación lleva por nombre “mujer y vida” ya que el ser humano se convierte en vida desde el primer instante que esta en el vientre, esta aplicación te ayudará a tener más conocimiento, sobre todo en el ámbito de los abortos; también tendrá la posibilidad del acceso de la pareja (solo si ellos lo desean).
 
 ## Tablero de visión del producto 
 ![image](https://user-images.githubusercontent.com/66490549/85882428-de47fa00-b7a4-11ea-90a6-b3d99c8f18ad.png)
