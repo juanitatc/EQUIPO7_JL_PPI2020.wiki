@@ -25,4 +25,6 @@ https://marvelapp.com/prototype/4ibca80
 # Mapa Historia De Usuarios 
 ![image (4)](https://user-images.githubusercontent.com/66490549/89675813-326bf100-d8b0-11ea-823e-a9382b24ba5e.png)
 
+# Prototipo De Alta Fidelidad
+https://marvelapp.com/prototype/4ibca80/screen/71417623
 
