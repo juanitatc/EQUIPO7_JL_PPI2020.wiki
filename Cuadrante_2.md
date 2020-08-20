@@ -3,7 +3,7 @@
 ## Prototipo De Baja Fidelidad
 https://marvelapp.com/prototype/4ibca80
 
-## Historias De Usuarios 
+## HISTORIAS DE USUARIO 
 
 • Como usuario quiero una cuenta solo para mi en la cual llevar mi proceso de ciclo menstrual 
 
