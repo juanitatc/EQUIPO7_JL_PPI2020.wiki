@@ -27,5 +27,5 @@ Brindar una aplicación para las mujeres que comienzan su vida sexual activa y a
 ![Interesados](https://user-images.githubusercontent.com/66490549/85882264-90cb8d00-b7a4-11ea-91ae-bb5a69a393e3.png)
 
 # Validación Usuarios 
-![image (2)](https://user-images.githubusercontent.com/66490549/89665929-13b12e80-d89f-11ea-87ae-a15a0339a6ed.png)
-![image (3)](https://user-images.githubusercontent.com/66490549/89665938-1875e280-d89f-11ea-8b40-6c604fa7dd3b.png)
+![image (1)](https://user-images.githubusercontent.com/66490549/90809344-f50f5680-e2e6-11ea-9d65-b9e0c52e4e7c.png)
+![image](https://user-images.githubusercontent.com/66490549/90809376-fe98be80-e2e6-11ea-8902-92cab808663a.png)
