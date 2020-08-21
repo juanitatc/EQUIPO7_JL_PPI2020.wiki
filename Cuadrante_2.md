@@ -80,6 +80,9 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 ![Captura4](https://user-images.githubusercontent.com/66490549/90843864-32480880-e328-11ea-8820-6857383531b5.PNG)
 ![Captura5](https://user-images.githubusercontent.com/66490549/90843894-3d029d80-e328-11ea-8585-1c2a7cc88417.PNG)
 
+# Metodología OOUX
+![OOUX](https://user-images.githubusercontent.com/66490549/90846936-fb292580-e32e-11ea-8ce5-da7190efb3ef.PNG)
+![OOUX2](https://user-images.githubusercontent.com/66490549/90846949-0419f700-e32f-11ea-86d8-f59dea45e330.PNG)
 				
 				
 				
