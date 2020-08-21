@@ -6,15 +6,15 @@ https://marvelapp.com/prototype/4ibca80
 
 ## HISTORIAS DE USUARIO 
 
-• Como usuario quiero una cuenta solo para mi en la cual llevar mi proceso de ciclo menstrual 
+>  Como usuario quiero una cuenta solo para mi en la cual llevar mi proceso de ciclo menstrual 
 
-• Como usuario usare la app para tener más información sobre los cuidados en una relación sexual, embarazos y mi periodo menstrual
+>  Como usuario usare la app para tener más información sobre los cuidados en una relación sexual, embarazos y mi periodo menstrual
  
-• Como usuario quiero la opción de comentar e infórmar sobre mis estados de ánimos sobre mi ciclo menstrual 
+> Como usuario quiero la opción de comentar e infórmar sobre mis estados de ánimos sobre mi ciclo menstrual 
 
-• Como usuario quiero tener el acceso a realizar comentarios (consejos, tips, experiencias) que yo desee compartir y que me hallan servido 
+>  Como usuario quiero tener el acceso a realizar comentarios (consejos, tips, experiencias) que yo desee compartir y que me hallan servido 
 
-• Como usuario quiero la posibilidad de que mi pareja este al tanto de mi ciclo menstrual y de nuestros planes de tener o no tener un hijo 
+> Como usuario quiero la posibilidad de que mi pareja este al tanto de mi ciclo menstrual y de nuestros planes de tener o no tener un hijo 
 
 # CRITERIOS DE ACEPTACIÓN
 
@@ -64,7 +64,7 @@ https://marvelapp.com/prototype/4ibca80
 
 
 # Mapa Historia De Usuarios 
-![image (4)](https://user-images.githubusercontent.com/66490549/89675813-326bf100-d8b0-11ea-823e-a9382b24ba5e.png)
+![MAPA](https://user-images.githubusercontent.com/66490549/90842846-dda38e00-e325-11ea-8e6e-2c2227a4388b.PNG)
 
 # Prototipo De Alta Fidelidad
 https://marvelapp.com/prototype/4ibca80/screen/71417623
@@ -74,4 +74,15 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 ![jjjjjhh](https://user-images.githubusercontent.com/66490549/90839730-d2e4fb00-e31d-11ea-9891-2fb4b9ea837c.png)
 
 # Flujo De Tareas
+![Captura](https://user-images.githubusercontent.com/66490549/90843809-193f5780-e328-11ea-94bb-cd2103959d9b.PNG)
+![Captura2](https://user-images.githubusercontent.com/66490549/90843821-1e040b80-e328-11ea-8240-4471519b4d58.PNG)
+![Captura3](https://user-images.githubusercontent.com/66490549/90843838-26f4dd00-e328-11ea-85de-2d791e734500.PNG)
+![Captura4](https://user-images.githubusercontent.com/66490549/90843864-32480880-e328-11ea-8820-6857383531b5.PNG)
+![Captura5](https://user-images.githubusercontent.com/66490549/90843894-3d029d80-e328-11ea-8585-1c2a7cc88417.PNG)
+
+				
+				
+				
+				
+				
 
