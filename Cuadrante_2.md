@@ -68,3 +68,8 @@ https://marvelapp.com/prototype/4ibca80
 # Prototipo De Alta Fidelidad
 https://marvelapp.com/prototype/4ibca80/screen/71417623
 
+# Validación Usuarios 
+![JJJJJ](https://user-images.githubusercontent.com/66490549/90839722-cc568380-e31d-11ea-8aa8-70691ec9307f.png)
+![jjjjjhh](https://user-images.githubusercontent.com/66490549/90839730-d2e4fb00-e31d-11ea-9891-2fb4b9ea837c.png)
+
+
