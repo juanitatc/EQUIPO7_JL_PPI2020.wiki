@@ -4,6 +4,9 @@
 ## Prototipo De Baja Fidelidad
 https://marvelapp.com/prototype/4ibca80
 
+##  Prototipo De Alta Fidelidad
+https://marvelapp.com/prototype/4ibca80/screen/71417623
+
 ## HISTORIAS DE USUARIO 
 
 >  Como usuario quiero una cuenta solo para mi en la cual llevar mi proceso de ciclo menstrual 
@@ -66,12 +69,55 @@ https://marvelapp.com/prototype/4ibca80
 # Mapa Historia De Usuarios 
 ![MAPA](https://user-images.githubusercontent.com/66490549/90842846-dda38e00-e325-11ea-8e6e-2c2227a4388b.PNG)
 
-# Prototipo De Alta Fidelidad
-https://marvelapp.com/prototype/4ibca80/screen/71417623
 
-# Validación Usuarios 
-![JJJJJ](https://user-images.githubusercontent.com/66490549/90839722-cc568380-e31d-11ea-8aa8-70691ec9307f.png)
-![jjjjjhh](https://user-images.githubusercontent.com/66490549/90839730-d2e4fb00-e31d-11ea-9891-2fb4b9ea837c.png)
+# Validación Prototipo
+<table>
+<tr>
+<td>NOMBRE</td>
+<td>CARGO</td>
+<td>FIRMA</td>
+<td>Es clara la forma como el prototipo soluciona el problema</td>
+<td>¿Que sugerencias tiene?¿Es fácil de usarla?</td>
+</tr>
+<tr>
+<td> Luisa García Perea</td>
+<td> Estudiante </td>
+<td>  </td>
+<td>  Si, siento que es una aplicación fácil de utilizar y la idea que esta aplicación nos muestra es muy buena para las mujeres </td>
+<td>Organizar los botones para que se sienta mas fácil de manejar porque lo otro esta perfecto</td>
+</tr>
+<tr>
+<td> Gloria Esmeralda Gallego Marin </td>
+<td> Ama de casa </td>
+<td> </td>
+<td> Esta muy claro ya que dara una mayor nformación para que los jovenes se sientan bien</td>
+<td>Organizar un poco mas la letra ya que hay partes que se ven muy claras</td>
+</tr>
+<tr>
+<td> Elisa Calderón Berrio </td>
+<td> Ama de casa </td>
+<td>  </td>
+<td>  Esta muy buena la aplicación Le sirve a los jovenes que no tienen una idea clara sobre su vida sexual, sobre su menstruación entre otras cosas </td>
+<td>Realmente me gusta todo, me gusta muco el color que esta tiene y cobre todo la comodidad y facilidad que da</td>
+</tr>
+<tr>
+<td> Estefania Yepes Perez </td>
+<td> Universitaria </td>
+<td>  </td>
+<td>  Uno como joven necesita mucha ayuda sobre los temas como a sexualidad y la menstruación y por eso esta aplicación es la indicada</td>
+<td>Solo mejorar un poco la letra de resto me gusta demasiado los colores y la forma que emplean </td>
+</tr>
+<tr>
+<td> camila Arbelaez</td>
+<td> Estudiante </td>
+<td>  </td>
+<td>  Es una aplicación demasiado buena y realmente saldría adelante ya que brindaría ayuda a los demás </td>
+<td>Solamente implementar mas consejos ya que esto mejoraría mucho la aplicación y sobre todo nuestros cuidados personales</td>
+
+</tr>
+</table>				
+				
+
 
 # Flujo De Tareas
 ![Captura](https://user-images.githubusercontent.com/66490549/90843809-193f5780-e328-11ea-94bb-cd2103959d9b.PNG)
@@ -84,8 +130,6 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 ![OOUX](https://user-images.githubusercontent.com/66490549/90846936-fb292580-e32e-11ea-8ce5-da7190efb3ef.PNG)
 ![OOUX2](https://user-images.githubusercontent.com/66490549/90846949-0419f700-e32f-11ea-86d8-f59dea45e330.PNG)
 				
-				
-				
-				
+			
 				
 
