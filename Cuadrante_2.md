@@ -82,35 +82,35 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 <tr>
 <td> Luisa García Perea</td>
 <td> Estudiante </td>
-<td>  </td>
+<td> Luisa García Perea </td>
 <td>  Si, siento que es una aplicación fácil de utilizar y la idea que esta aplicación nos muestra es muy buena para las mujeres </td>
 <td>Organizar los botones para que se sienta mas fácil de manejar porque lo otro esta perfecto</td>
 </tr>
 <tr>
 <td> Gloria Esmeralda Gallego Marin </td>
 <td> Ama de casa </td>
-<td> </td>
+<td> Gloria Esmeralda Gallego Marin </td>
 <td> Esta muy claro ya que dara una mayor nformación para que los jovenes se sientan bien</td>
 <td>Organizar un poco mas la letra ya que hay partes que se ven muy claras</td>
 </tr>
 <tr>
 <td> Elisa Calderón Berrio </td>
 <td> Ama de casa </td>
-<td>  </td>
+<td> Elisa Calderón Berrio </td>
 <td>  Esta muy buena la aplicación Le sirve a los jovenes que no tienen una idea clara sobre su vida sexual, sobre su menstruación entre otras cosas </td>
 <td>Realmente me gusta todo, me gusta mucho el color que esta tiene y cobre todo la comodidad y facilidad que da</td>
 </tr>
 <tr>
 <td> Estefania Yepes Perez </td>
 <td> Universitaria </td>
-<td>  </td>
+<td> Estefania Yepes Perez  </td>
 <td>  Uno como joven necesita mucha ayuda sobre los temas como a sexualidad y la menstruación y por eso esta aplicación es la indicada</td>
 <td>Solo mejorar un poco la letra de resto me gusta demasiado los colores y la forma que emplean </td>
 </tr>
 <tr>
 <td> camila Arbelaez</td>
 <td> Estudiante </td>
-<td>  </td>
+<td> camila Arbelaez </td>
 <td>  Es una aplicación demasiado buena y realmente saldría adelante ya que brindaría ayuda a los demás </td>
 <td>Solamente implementar mas consejos ya que esto mejoraría mucho la aplicación y sobre todo nuestros cuidados personales</td>
 
