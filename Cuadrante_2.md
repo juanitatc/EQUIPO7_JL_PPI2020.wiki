@@ -67,11 +67,11 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 
 
 # Mapa Historia De Usuarios 
-![MAPA](https://user-images.githubusercontent.com/66490549/90842846-dda38e00-e325-11ea-8e6e-2c2227a4388b.PNG)
+> ![MAPA](https://user-images.githubusercontent.com/66490549/90842846-dda38e00-e325-11ea-8e6e-2c2227a4388b.PNG)
 
 
 # Validación Prototipo
-<table>
+> <table>
 <tr>
 <td>NOMBRE</td>
 <td>CARGO</td>
@@ -120,14 +120,15 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 
 
 # Flujo De Tareas
-![Captura](https://user-images.githubusercontent.com/66490549/90843809-193f5780-e328-11ea-94bb-cd2103959d9b.PNG)
-![Captura2](https://user-images.githubusercontent.com/66490549/90843821-1e040b80-e328-11ea-8240-4471519b4d58.PNG)
-![Captura3](https://user-images.githubusercontent.com/66490549/90843838-26f4dd00-e328-11ea-85de-2d791e734500.PNG)
-![Captura4](https://user-images.githubusercontent.com/66490549/90843864-32480880-e328-11ea-8820-6857383531b5.PNG)
-![Captura5](https://user-images.githubusercontent.com/66490549/90843894-3d029d80-e328-11ea-8585-1c2a7cc88417.PNG)
+![Captura6](https://user-images.githubusercontent.com/66490549/91502019-acc6da00-e88c-11ea-8793-ea16b50587e3.PNG)
+![Captura1](https://user-images.githubusercontent.com/66490549/91502029-ae909d80-e88c-11ea-952a-1ae5a166b2a4.PNG)
+![Captura3](https://user-images.githubusercontent.com/66490549/91502026-adf80700-e88c-11ea-89c2-d72b547fc074.PNG)
+![Captura2](https://user-images.githubusercontent.com/66490549/91502027-adf80700-e88c-11ea-82d7-668dd2aaa92e.PNG)
+![Captura](https://user-images.githubusercontent.com/66490549/91502030-ae909d80-e88c-11ea-8103-1a9738c3c019.PNG)
+![Captura5](https://user-images.githubusercontent.com/66490549/91502024-ad5f7080-e88c-11ea-8727-109c857e43a9.PNG)
 
 # Metodología OOUX
-![NOTAS 1](https://user-images.githubusercontent.com/66490549/91501422-3c6b8900-e88b-11ea-8fab-e4d96e78446e.PNG)
+> ![NOTAS 1](https://user-images.githubusercontent.com/66490549/91501422-3c6b8900-e88b-11ea-8fab-e4d96e78446e.PNG)
 				
 			
 				
