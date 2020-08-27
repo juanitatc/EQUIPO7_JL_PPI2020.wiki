@@ -7,19 +7,19 @@ https://marvelapp.com/prototype/4ibca80
 ##  Prototipo De Alta Fidelidad
 https://marvelapp.com/prototype/4ibca80/screen/71417623
 
-## HISTORIAS DE USUARIO 
+## Historia De Usuario 
 
 >  Como usuario quiero una cuenta solo para mi en la cual llevar mi proceso de ciclo menstrual 
 
 >  Como usuario usare la app para tener más información sobre los cuidados en una relación sexual, embarazos y mi periodo menstrual
  
-> Como usuario quiero la opción de comentar e infórmar sobre mis estados de ánimos sobre mi ciclo menstrual 
+> Como usuario quiero la opción de comentar e informar sobre mis estados de ánimos sobre mi ciclo menstrual 
 
 >  Como usuario quiero tener el acceso a realizar comentarios (consejos, tips, experiencias) que yo desee compartir y que me hallan servido 
 
 > Como usuario quiero la posibilidad de que mi pareja este al tanto de mi ciclo menstrual y de nuestros planes de tener o no tener un hijo 
 
-# CRITERIOS DE ACEPTACIÓN
+## Criterios De Aceptación
 
 ## “Como usuario quiero la opción de comentar e informarme sobre mis estados de ánimos y ciclo menstrual”
 
