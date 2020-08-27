@@ -27,5 +27,48 @@ Otro factor que se conoce es la falta de responsabilidad ya que existen diferent
 > ![Interesados](https://user-images.githubusercontent.com/66490549/85882264-90cb8d00-b7a4-11ea-91ae-bb5a69a393e3.png)
 
 # Validación Usuarios 
-![image (1)](https://user-images.githubusercontent.com/66490549/90809344-f50f5680-e2e6-11ea-9d65-b9e0c52e4e7c.png)
-![image](https://user-images.githubusercontent.com/66490549/90809376-fe98be80-e2e6-11ea-8902-92cab808663a.png)
+<table>
+<tr>
+<td>NOMBRE</td>
+<td>CARGO</td>
+<td>FIRMA</td>
+<td>¿Por qué es importante y útil la idea de proyecto?</td>
+<td>¿Cuál es su público (a quién le servirá)?</td>
+</tr>
+<tr>
+<td> Luisa García Perea</td>
+<td> Estudiante </td>
+<td>  Luisa Garcia</td>
+<td>  Ayuda a las personas sobre como tomar su vida sexual </td>
+<td>Todas las edades</td>
+</tr>
+<tr>
+<td> Gloria Esmeralda Gallego Marin </td>
+<td> Ama de casa </td>
+<td> Gloria Esmeralda </td>
+<td> Esta dara una razon por la cual acompañar mas a nuestras hijas</td>
+<td>Adolecentes</td>
+</tr>
+<tr>
+<td> Elisa Calderón Berrio </td>
+<td> Ama de casa </td>
+<td> Elisa Calderón</td>
+<td>  Le sirve a los jovenes que no tienen una idea clara sobre el aborto </td>
+<td>Jovenes </td>
+</tr>
+<tr>
+<td> Estefania Yepes Perez </td>
+<td> Universitaria </td>
+<td> Estefania Yepes Perez </td>
+<td>  Reflexionar sobre porque esta mal el aborto sin razones justas</td>
+<td>Adolecentes</td>
+</tr>
+<tr>
+<td> camila Arbelaez</td>
+<td> Estudiante </td>
+<td> camila Arbelaez </td>
+<td>  Facilita comprender el porque es importante cuidarse al tener relaciones </td>
+<td>Todas las edades</td>
+
+</tr>
+</table>		
