@@ -67,7 +67,7 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 
 
 # Mapa Historia De Usuarios 
-> ![MAPA](https://user-images.githubusercontent.com/66490549/90842846-dda38e00-e325-11ea-8e6e-2c2227a4388b.PNG)
+> ![MAPA](https://user-images.githubusercontent.com/66490549/91503515-4479f780-e890-11ea-88a6-2c3d7198c3f9.PNG)
 
 
 # Validación Prototipo
