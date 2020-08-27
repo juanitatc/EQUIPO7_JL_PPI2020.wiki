@@ -98,7 +98,7 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 <td> Ama de casa </td>
 <td>  </td>
 <td>  Esta muy buena la aplicación Le sirve a los jovenes que no tienen una idea clara sobre su vida sexual, sobre su menstruación entre otras cosas </td>
-<td>Realmente me gusta todo, me gusta muco el color que esta tiene y cobre todo la comodidad y facilidad que da</td>
+<td>Realmente me gusta todo, me gusta mucho el color que esta tiene y cobre todo la comodidad y facilidad que da</td>
 </tr>
 <tr>
 <td> Estefania Yepes Perez </td>
