@@ -71,7 +71,7 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 
 
 # Validación Prototipo
-> <table>
+<table>
 <tr>
 <td>NOMBRE</td>
 <td>CARGO</td>
@@ -118,9 +118,8 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 </table>				
 				
 
-
 # Flujo De Tareas
-![Captura6](https://user-images.githubusercontent.com/66490549/91502019-acc6da00-e88c-11ea-8793-ea16b50587e3.PNG)
+> ![Captura6](https://user-images.githubusercontent.com/66490549/91502019-acc6da00-e88c-11ea-8793-ea16b50587e3.PNG)
 ![Captura1](https://user-images.githubusercontent.com/66490549/91502029-ae909d80-e88c-11ea-952a-1ae5a166b2a4.PNG)
 ![Captura3](https://user-images.githubusercontent.com/66490549/91502026-adf80700-e88c-11ea-89c2-d72b547fc074.PNG)
 ![Captura2](https://user-images.githubusercontent.com/66490549/91502027-adf80700-e88c-11ea-82d7-668dd2aaa92e.PNG)
