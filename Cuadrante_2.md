@@ -103,7 +103,7 @@ https://marvelapp.com/prototype/4ibca80/screen/71417623
 <tr>
 <td> Estefania Yepes Perez </td>
 <td> Universitaria </td>
-<td>  </td>
+<td> Estefania Yepes Perez </td>
 <td>  Uno como joven necesita mucha ayuda sobre los temas como a sexualidad y la menstruación y por eso esta aplicación es la indicada</td>
 <td>Solo mejorar un poco la letra de resto me gusta demasiado los colores y la forma que emplean </td>
 </tr>
