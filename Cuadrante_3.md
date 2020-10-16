@@ -7,7 +7,9 @@
 > ![mapa 2](https://user-images.githubusercontent.com/66490549/94880699-4e5fbf00-0429-11eb-88ff-760142cf6010.PNG)
 
 # INVENTARIO
-![Captura1](https://user-images.githubusercontent.com/66490549/94883521-828aae00-0430-11eb-959a-53a2c3caa847.PNG)
-![Captura2](https://user-images.githubusercontent.com/66490549/94883520-828aae00-0430-11eb-9be1-4b665daea677.PNG)
-![Captura3](https://user-images.githubusercontent.com/66490549/94883518-81f21780-0430-11eb-9d2d-92eba79f81c3.PNG)
-![Captura4](https://user-images.githubusercontent.com/66490549/94883516-81598100-0430-11eb-97ed-f675d154896a.PNG)
+![6](https://user-images.githubusercontent.com/66490549/96198127-93035400-0f19-11eb-8cb5-218ab2b53f84.PNG)
+![5](https://user-images.githubusercontent.com/66490549/96198129-94348100-0f19-11eb-9754-1ff8f64f66bb.PNG)
+![4](https://user-images.githubusercontent.com/66490549/96198130-94348100-0f19-11eb-9df9-e4a9ac5685e9.PNG)
+![3](https://user-images.githubusercontent.com/66490549/96198132-94cd1780-0f19-11eb-915a-fb66c3d5883f.PNG)
+![2](https://user-images.githubusercontent.com/66490549/96198134-9565ae00-0f19-11eb-8954-5dbafb751c3d.PNG)
+![1](https://user-images.githubusercontent.com/66490549/96198135-9565ae00-0f19-11eb-9d8b-29810b163bad.PNG)
